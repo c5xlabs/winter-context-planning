@@ -21,6 +21,8 @@ and get paged for it. An assumption is the one exception: it still states its in
   product backstory instead of retelling it.
 - **Short declarative sentences.** Lists are fine for parallel constraints. Engineering content does not need the
   connected prose that product intent does.
+- **Plain words before identifiers.** State the fact in words first. Add a path, resource name, field, or value only
+  where the reader must find, match, or type it. Cite a file by its path, without line numbers.
 
 > A reservation still unclaimed when its shift closes is released within 60 s of the close. A release returns the tool
 > to the catalog and emits one `reservation.lapsed` event. Serves `product:no-show-release`.
@@ -37,7 +39,10 @@ These tells sound fluent and say little. Rewrite them when you find them:
 - **An opener that restates the heading** before saying anything new.
 - **Meta lines**: "This section describes…", "Note that…".
 - **Em-dash chains** stacking asides into one sentence.
-- **Bold-label bullet cascades** standing in for plain constraints.
+- **Bold-label bullet cascades** standing in for plain constraints. A bullet that opens with a bolded sentence stating
+  its whole fact is not one.
+- **Identifier pile-ups**: a sentence that strings several paths, names, line numbers, and values together, so the
+  reader decodes it before learning what it says.
 - **A narrated user story** where a statement would do.
 
 > **Avoid:** To ensure a seamless reservation experience, the system will leverage a robust, scalable notification

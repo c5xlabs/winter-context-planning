@@ -41,6 +41,25 @@ Acceptance:
 - A roster change the stand-in submits 61 seconds after the end time is refused.
 ```
 
+## What already holds (planning:what-already-holds)
+
+`## What already holds` lists existing behaviour the work builds on, such as another epic's delivered requirement, a
+contract it consumes, or a system limit, so the reader knows what not to rebuild or break. A reader skims it before the
+requirements, so it is written to be skimmed:
+
+- One fact per bullet.
+- The bullet opens with one short sentence that states the fact on its own, in bold.
+- One to three short sentences follow, saying what the fact constrains: what the work must keep, avoid, or work around.
+- Its source comes last, in parentheses: a path, a cited id, or a research file. A detail the source already holds, and
+  that no requirement below depends on, stays in the source.
+
+> - **Reservations are already released at shift close.** The release job returns the tool to the catalog and emits one
+>   `reservation.lapsed` event. The new pickup list consumes that event and must not release reservations itself.
+>   (`epic:tool-library/shift-release`)
+
+> **Avoid:** `jobs/release.ts:40-88` runs `releaseLapsed()` on `shift.closed` via `QUEUE_URL`, sets `status=LAPSED`,
+> writes `catalog_items.available=true`, and emits `reservation.lapsed` (`schema/events.ts:12`).
+
 ## Brief requirements (planning:brief-requirements)
 
 A requirement that one sentence fully states can be a bullet instead of a section. Brief requirements gather in a
@@ -91,9 +110,7 @@ An `engineering.md` holds, in order:
 
 1. A `#` title, then one line citing the folder's `epic:` or `initiative:` id or naming its project. The root file has
    no such line.
-2. Optionally, `## What already holds`: existing behaviour the work builds on, such as another epic's delivered
-   requirement, a contract it consumes, or a system limit, each cited or linked, so the reader knows what not to rebuild
-   or break.
+2. Optionally, `## What already holds` (`planning:what-already-holds`).
 3. Optionally, `## Brief requirements` (`planning:brief-requirements`).
 4. The full `engineering:` records.
 5. Optionally, `## Open questions` (`planning:inline-questions`).
