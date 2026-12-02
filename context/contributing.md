@@ -131,4 +131,5 @@ answered, fold the answer into the text and delete the bullet.
 - Every milestone chart and ledger naming a changed epic is current (`planning:milestone-registry`,
   `planning:delivery-ledger`), and the epic's folder matches its status (`planning:delivered-archive`).
 - Every slice still meets `planning:slice-files` and `planning:slice-order`.
+- Every `sequence.md` beside a changed `epics:` list or `slices/` still matches it (`planning:sequence`).
 - Nothing in `supporting/` was edited unless someone asked (`planning:layout`).

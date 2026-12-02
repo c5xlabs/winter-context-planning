@@ -36,9 +36,9 @@ Apart from its `code:` pointers, a slice holds nothing of its own. Every fact in
 assumptions, spec, or decisions, or from a constraint binding the epic, and the slice cites it there. If a slice needs a
 fact none of them states, add the fact to its home first. Slices can then always be deleted and cut again without loss.
 
-Nothing outside an epic's `slices/` names one of its slices. Slices carry no status: the tracker owns their progress,
-and the epic's `status:` says when the whole epic is delivered. They are written in the engineering voice
-(`planning:engineering-voice`).
+Nothing outside an epic's `slices/` names one of its slices, except the epic's own `sequence.md` (`planning:sequence`).
+Slices carry no status: the tracker owns their progress, and the epic's `status:` says when the whole epic is delivered.
+They are written in the engineering voice (`planning:engineering-voice`).
 
 ## Cutting slices (planning:slice-cuts)
 
@@ -79,8 +79,9 @@ needs a design its builder cannot settle locally means the spec is missing a sec
 
 ## Slice order (planning:slice-order)
 
-The numbers give the build order and `depends-on` gives the reasons. Every slice a slice depends on has a lower number;
-slices with no dependency between them can be built in parallel.
+The numbers give the build order and `depends-on` gives the reasons. An epic's optional `sequence.md` walks through that
+order and never contradicts it. Every slice a slice depends on has a lower number; slices with no dependency between
+them can be built in parallel.
 
 A slice depends on another only when it builds on something that one introduces — a table, an interface, an event, a
 flag. Touching the same file is not a dependency; the later slice rebases. If a slice can be built against a mock and
@@ -96,6 +97,6 @@ An epic can be sliced at any time. Slicing works best once requirements are sett
 slicing early is a good way to find gaps: each missing fact becomes an assumption, requirement, decision, spec section,
 or open question.
 
-Re-slicing rewrites `slices/` in place. A slice with an `external:` keeps its name and `external:` as long as it
-describes the same change; the rest can be renumbered, rewritten, or deleted. The folder moves to `delivered/` with its
-epic and freezes there (`planning:delivered-archive`).
+Re-slicing rewrites `slices/` in place, and the epic's `sequence.md`, if it has one, in the same change. A slice with an
+`external:` keeps its name and `external:` as long as it describes the same change; the rest can be renumbered,
+rewritten, or deleted. The folder moves to `delivered/` with its epic and freezes there (`planning:delivered-archive`).

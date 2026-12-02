@@ -93,6 +93,7 @@ Each fact has one source:
 | -------------------------------------------------- | ----------------------------------------------------- |
 | An epic's status and refinement                    | Its `epic.md` frontmatter, tracker-planned epics too  |
 | An initiative's epics, in order                    | Its `initiative.md` frontmatter                       |
+| Why that order, and what each epic needs first     | Its `sequence.md`, when it has one                    |
 | What each unreached milestone needs                | `milestones.md`                                       |
 | Work-item workflow, and progress inside an epic    | The work tracker                                      |
 | Ids in other systems                               | The `external:` frontmatter of the epic or initiative |
@@ -133,4 +134,5 @@ After its frontmatter, an `initiative.md` holds, in order:
 3. `## The outcome`, naming its epics in prose.
 4. Optionally, `## Left for later` and `## Stance`, the rules every epic in it must keep.
 
-It doesn't carry an epics list, status, build order, or `product:` records.
+It doesn't carry an epics list, status, build order, or `product:` records. The reasons for the order, and what each
+epic needs first, may go in a `sequence.md` beside it (`planning:sequence`).

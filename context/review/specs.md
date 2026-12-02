@@ -6,8 +6,8 @@ leaving consequential choices to the builder. Assessment and finding weight use 
 
 ## Spec dimensions (planning:spec-review)
 
-Routine implementation choices can remain local. Missing choices matter when they change a contract, ownership
-boundary, compatibility promise, or the way correctness is established.
+Routine implementation choices can remain local. Missing choices matter when they change a contract, ownership boundary,
+compatibility promise, or the way correctness is established.
 
 ### Requirement coverage
 

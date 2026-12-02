@@ -42,9 +42,10 @@ The artifact supports correct, verifiable work, but could be clearer, smaller, o
 
 ## Stage and evidence (planning:review-stage)
 
-Readiness is relative to the artifact being judged, not to a fully implemented product. Missing downstream artifacts are
-not defects before their stage: a spec need not already have slices, and a greenfield repository need not already have
-the architecture guidance or verification tools the work explicitly establishes.
+Readiness is relative to the artifact being judged, not to a fully implemented product. Optional documents, such as a
+`sequence.md`, are never defects by their absence. Missing downstream artifacts are not defects before their stage: a
+spec need not already have slices, and a greenfield repository need not already have the architecture guidance or
+verification tools the work explicitly establishes.
 
 Planned bootstrap work must still make each dependent change's correctness assessable as it lands. A planned test is
 evidence that a contract can be verified, not evidence that its implementation already passes. Existing code or tool

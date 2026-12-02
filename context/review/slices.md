@@ -53,7 +53,8 @@ slices.
 
 `planning:slice-files` governs each file; `planning:slice-cuts` and `planning:slice-order` govern the cut and its
 dependencies. `planning:slice-lifecycle` governs identity when re-slicing. The assessment checks those contracts without
-requiring speculative code pointers or a particular task tracker.
+requiring speculative code pointers or a particular task tracker. An epic's `sequence.md` is optional, and its absence
+is never a finding; when one exists, it is judged only on whether it matches the slices (`planning:sequence`).
 
 Verification and guidance may be introduced by the foundation being planned rather than assumed to exist already. Their
 placement is judged by whether each change can be built, reviewed, and verified as it lands, not by a fixed

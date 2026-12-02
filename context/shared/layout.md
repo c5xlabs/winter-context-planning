@@ -21,6 +21,7 @@ initiative folder holds `initiative.md`, its epic folders, and whichever of the 
 | `assumptions.md`  | Engineering | The assumptions its requirements rest on ([`../engineering/assumptions.md`](../engineering/assumptions.md))   |
 | `spec.md`         | Engineering | The epic's technical contracts ([`../engineering/specs.md`](../engineering/specs.md))                         |
 | `slices/`         | Engineering | The ordered changes that build the epic ([`../engineering/slices.md`](../engineering/slices.md))              |
+| `sequence.md`     | Shared      | Optional: the order its epics or slices land in, and why ([`./sequence.md`](./sequence.md))                   |
 | `decisions.md`    | Shared      | Decisions of both tiers, open and made ([`./decisions.md`](./decisions.md))                                   |
 | `research/`       | Shared      | Investigation local to the folder                                                                             |
 | `assets/`         | Shared      | Non-markdown material: proofs of concept, sample configs, images, data                                        |
@@ -40,9 +41,9 @@ is edited only when someone asks.
 ## File ownership (planning:file-ownership)
 
 Each content file is owned by one tier or shared by both. An owned file follows only its own tier's rules. Shared files
-and folders — `decisions.md`, `research/`, `assets/`, `presentations/`, `supporting/`, and the `epic.md` of an epic
-planned in a tracker — have one format that binds both tiers, as does the layout itself. A repo may hold product
-content, engineering content, or both.
+and folders — `decisions.md`, `sequence.md`, `research/`, `assets/`, `presentations/`, `supporting/`, and the `epic.md`
+of an epic planned in a tracker — have one format that binds both tiers, as does the layout itself. A repo may hold
+product content, engineering content, or both.
 
 ## File or folder (planning:file-or-folder)
 

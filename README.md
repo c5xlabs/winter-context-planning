@@ -33,6 +33,8 @@ docs say what is true today.
 - **Stable, citable ids** — `persona:`, `job:`, `initiative:`, `epic:`, `product:`, `milestone:`, and `decision:` ids
   built from slugs, never numbers, each with one canonical home.
 - **Decisions** — open until the call is made, with clarifying questions inline at the end of the file they concern.
+- **Sequences** — an optional `sequence.md` that walks through an initiative's epics or an epic's slices as a story: the
+  order they land in, what each changes, what it needs first, rough sizes, and a top-to-bottom story map.
 - **Mockups** — the kit a repo supplies, how mockups are authored, and how they are published.
 - **Product voice** — the voice product intent is written in, and the tells it avoids.
 - **Delivering an epic** — a workflow for marking an epic delivered and archiving its folder.
