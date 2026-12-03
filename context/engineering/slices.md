@@ -29,12 +29,19 @@ The body follows, in order:
 1. A `#` title and one short paragraph: what the change builds, the `product:` and `engineering:` requirements and spec
    sections it delivers, the constraint or decision that shapes it, and any open decision it waits on.
 2. `## Change` — a short list of what the system does once it lands that it did not before, and what it leaves alone.
-3. `## Acceptance` — the checks that show it is done, each verifiable by a test.
+3. `## Acceptance` — the checks that show it is done, each naming the method that verifies it.
 4. Optionally, `## Out of scope` — neighbouring work a reader might expect here, naming the slice or epic that has it.
 
-Apart from its `code:` pointers, a slice holds nothing of its own. Every fact in it comes from the epic's requirements,
-assumptions, spec, or decisions, or from a constraint binding the epic, and the slice cites it there. If a slice needs a
-fact none of them states, add the fact to its home first. Slices can then always be deleted and cut again without loss.
+Each target project declares how its changes are verified: the methods and test levels its own documentation names. Read
+those declarations before writing acceptance. Each acceptance check names the declared method that observes it, at the
+narrowest level that can, as a pointer, the way `code:` is: the method, not its commands or test cases. A check no
+declared method can observe names the method the slice builds, and building it is part of the slice's change. When a
+project declares nothing, state each check so a test could verify it.
+
+Apart from its `code:` and verification-method pointers, a slice holds nothing of its own. Every fact in it comes from
+the epic's requirements, assumptions, spec, or decisions, or from a constraint binding the epic, and the slice cites it
+there. If a slice needs a fact none of them states, add the fact to its home first. Slices can then always be deleted
+and cut again without loss.
 
 Nothing outside an epic's `slices/` names one of its slices, except the epic's own `sequence.md` (`planning:sequence`).
 Slices carry no status: the tracker owns their progress, and the epic's `status:` says when the whole epic is delivered.

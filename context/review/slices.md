@@ -31,8 +31,8 @@ the applicable compatibility promise.
 
 ### Verifiability
 
-Acceptance checks exercise the changed behavior through existing methods or methods built by the work. The evidence
-distinguishes success from the relevant failure.
+Each acceptance check names a method the target project declares, at the narrowest level that observes the changed
+behavior, or a method the work builds. The evidence distinguishes success from the relevant failure.
 
 ### Cohesion and size
 
