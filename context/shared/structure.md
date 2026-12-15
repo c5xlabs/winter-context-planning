@@ -56,6 +56,7 @@ exactly one place its answer goes:
 | In what steps is it built?                        | The epic folder's `slices/`                                                            |
 | In what order does it land, and why?              | The initiative's or epic's `sequence.md`, when it has one                              |
 | What did we learn?                                | The owning folder's `research/`, or the root `research/<subject>/` when it isn't local |
+| What does it look like as a picture?              | The owning folder's `diagrams/`, when it has one                                       |
 | What did we settle, or leave to decide?           | The owning folder's `decisions.md`                                                     |
 | What did this mean?                               | The `## Open questions` at the end of the file it concerns                             |
 

@@ -35,6 +35,8 @@ docs say what is true today.
 - **Decisions** — open until the call is made, with clarifying questions inline at the end of the file they concern.
 - **Sequences** — an optional `sequence.md` that walks through an initiative's epics or an epic's slices as a story: the
   order they land in, what each changes, what it needs first, rough sizes, and a top-to-bottom story map.
+- **Diagrams** — an optional `diagrams/` folder beside an initiative, epic, or project, drawn on request to support its
+  documents, with the `diagram-design` skill when it is installed.
 - **Mockups** — the kit a repo supplies, how mockups are authored, and how they are published.
 - **Product voice** — the voice product intent is written in, and the tells it avoids.
 - **Delivering an epic** — a workflow for marking an epic delivered and archiving its folder.

@@ -24,6 +24,7 @@ initiative folder holds `initiative.md`, its epic folders, and whichever of the 
 | `sequence.md`     | Shared      | Optional: the order its epics or slices land in, and why ([`./sequence.md`](./sequence.md))                   |
 | `decisions.md`    | Shared      | Decisions of both tiers, open and made ([`./decisions.md`](./decisions.md))                                   |
 | `research/`       | Shared      | Investigation local to the folder                                                                             |
+| `diagrams/`       | Shared      | Optional: diagrams supporting the folder's documents, never in `assets/` ([`./diagrams.md`](./diagrams.md))   |
 | `assets/`         | Shared      | Non-markdown material: proofs of concept, sample configs, images, data                                        |
 | `presentations/`  | Shared      | Material authored to be presented or published                                                                |
 | `mockups/`        | Product     | UI mockups, never in `assets/` ([`../product/mockups.md`](../product/mockups.md))                             |
@@ -31,8 +32,8 @@ initiative folder holds `initiative.md`, its epic folders, and whichever of the 
 The repo root holds `README.md`, `work/`, `delivered/` once anything is delivered, the program's `decisions.md`, and the
 program-wide product files (`planning:product-areas`). It also holds a `requirements.md` when a product requirement
 binds every epic, an `engineering.md` when an engineering record binds the whole system, and the shared `research/`,
-`presentations/`, and `supporting/` when there are any. A repo with projects repeats this layout inside each project
-folder and keeps at its root only what binds the whole program ([`./projects.md`](./projects.md)).
+`diagrams/`, `presentations/`, and `supporting/` when there are any. A repo with projects repeats this layout inside
+each project folder and keeps at its root only what binds the whole program ([`./projects.md`](./projects.md)).
 
 `research/` holds findings and options that stop short of a choice, one `research/<subject>/` folder per subject, with
 the scripts that produced the findings beside them. `supporting/` holds reference material authored outside the team and
@@ -41,9 +42,9 @@ is edited only when someone asks.
 ## File ownership (planning:file-ownership)
 
 Each content file is owned by one tier or shared by both. An owned file follows only its own tier's rules. Shared files
-and folders — `decisions.md`, `sequence.md`, `research/`, `assets/`, `presentations/`, `supporting/`, and the `epic.md`
-of an epic planned in a tracker — have one format that binds both tiers, as does the layout itself. A repo may hold
-product content, engineering content, or both.
+and folders — `decisions.md`, `sequence.md`, `research/`, `diagrams/`, `assets/`, `presentations/`, `supporting/`, and
+the `epic.md` of an epic planned in a tracker — have one format that binds both tiers, as does the layout itself. A repo
+may hold product content, engineering content, or both.
 
 ## File or folder (planning:file-or-folder)
 
