@@ -39,7 +39,33 @@ rows in the same change. An initiative's row takes the first matching status:
 | `planned`     | Otherwise.                            |
 
 A milestone enters before or with the epics it needs. It is reached when every row is `delivered`, and the change that
-delivers the last one moves its section into `delivered.md`.
+delivers the last one moves its section into `delivered.md`. An evergreen milestone is the exception
+(`planning:evergreen-milestone`).
+
+## Evergreen milestone (planning:evergreen-milestone)
+
+A registry may keep an evergreen milestone: a standing aim that new work keeps arriving for, such as keeping versions
+current and removing features nobody uses. It is optional, and a destination that can be reached is an ordinary
+milestone instead. It follows `planning:milestone-registry` except here:
+
+- It sits after the ordinary milestones and before `## Future state`.
+- Its paragraph opens with the marker **Evergreen.**
+- It is never reached and never moves into `delivered.md`, so `milestones.md` stays its id's home.
+- Its chart holds only undelivered work. The change that delivers an epic removes its row and records the epic under
+  `## Outside the milestones` in the ledger, unless another milestone it serves records it.
+- When the last row leaves, the heading and paragraph stay, and the line `Nothing is planned here now.` replaces the
+  chart until new work arrives.
+
+```markdown
+## Less to look after (milestone:less-to-look-after)
+
+**Evergreen.** Volunteers look after only what members still use: what nobody needs is announced as going, then taken
+away.
+
+| Epic                  | Status  |
+| --------------------- | ------- |
+| `epic:paper-sign-out` | planned |
+```
 
 ## Future state (planning:future-state)
 
@@ -77,9 +103,10 @@ moved here keeps its heading, which becomes the milestone id's home, and holds o
 and an `Epic | Notes` table: the chart's rows, each Notes cell saying in a few words what that epic covered. There are
 no dates; git records when a section moved.
 
-The ledger ends with `## Outside the milestones`, in the same shape, for delivered epics that served no milestone; the
-change that delivers such an epic adds its row. Omit the section when it would be empty. An empty ledger is just its
-heading and opening paragraph. Correct factual errors, but don't rewrite history into later vocabulary.
+The ledger ends with `## Outside the milestones`, in the same shape, for delivered epics that served no milestone or
+only an evergreen one (`planning:evergreen-milestone`); the change that delivers such an epic adds its row. Omit the
+section when it would be empty. An empty ledger is just its heading and opening paragraph. Correct factual errors, but
+don't rewrite history into later vocabulary.
 
 The ledger is not the `delivered/` archive (`planning:delivered-archive`), which takes an epic's folder when the epic is
 delivered, whether or not any milestone it serves is reached.

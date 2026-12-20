@@ -73,8 +73,8 @@ on where intent lives:
 ### Markers
 
 One line per status word that sits in a body rather than frontmatter: the milestone chart statuses `planned`, `ready`,
-`in-progress`, and `delivered` when the repo holds product content, the **Proposed.** marker on a requirement, and the
-**Open.** marker and **Decider:** line on a decision.
+`in-progress`, and `delivered` when the repo holds product content, the **Evergreen.** marker when a milestone uses it,
+the **Proposed.** marker on a requirement, and the **Open.** marker and **Decider:** line on a decision.
 
 ### Ids
 
