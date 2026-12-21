@@ -1,6 +1,6 @@
 # ❄️ winter-context-planning
 
-The **Planning Framework**: a [winter](https://github.com/paul-gross/winter) extension of rules for a planning repo, in
+The **Planning Framework**: a [winter](https://github.com/c5xlabs/winter) extension of rules for a planning repo, in
 two tiers. The **product tier** covers the charter, personas and jobs, initiatives, epics and milestones, product
 requirements, product decisions, and mockups, so product intent stays findable, citable, and readable by anyone who
 opens the repo. The **engineering tier** covers what the system must do, why, what engineering is assuming, how it is to
