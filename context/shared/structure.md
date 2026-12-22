@@ -27,9 +27,10 @@ Slices are derived from the requirements and spec and add no facts of their own.
 and documentation of what was built to the project repo that owns it; neither lives here. Product intent that has
 already been stated is not an assumption.
 
-At the root and in a project folder, engineering owns only `engineering.md`, for records that bind the whole program or
-project, with their engineering decisions in the `decisions.md` beside it. Engineering may also write the `epic.md` of
-an epic planned in a tracker, shaped by `planning:tracker-epic`.
+At the root and in a project folder, engineering owns only two files. `engineering.md` holds records that bind the whole
+program or project, with their engineering decisions in the `decisions.md` beside it. `spec.md` holds contracts shared
+more widely than one initiative (`planning:shared-contracts`); in a repo with projects, only a project folder has one.
+Engineering may also write the `epic.md` of an epic planned in a tracker, shaped by `planning:tracker-epic`.
 
 ## Document admission (planning:document-admission)
 
@@ -52,7 +53,7 @@ exactly one place its answer goes:
 | What are we building, and how will people use it? | The epic's `requirements.md`, or its `epic.md` when the records are inline             |
 | What must the system do?                          | The owning folder's `engineering.md`                                                   |
 | What are we assuming?                             | The `assumptions.md` of the folder whose requirements rest on it                       |
-| How is it built?                                  | The epic folder's `spec.md`, or `spec/` in folder form                                 |
+| How is it built?                                  | The owning folder's `spec.md`, or `spec/` in folder form                               |
 | In what steps is it built?                        | The epic folder's `slices/`                                                            |
 | In what order does it land, and why?              | The initiative's or epic's `sequence.md`, when it has one                              |
 | What did we learn?                                | The owning folder's `research/`, or the root `research/<subject>/` when it isn't local |
@@ -85,7 +86,7 @@ The repo leaves these out on purpose; don't add them:
 - A folder per service, component, or system area. A shared capability is an epic of its own.
 - A status folder other than `delivered/`. Progress lives in frontmatter and the work tracker, and moving to
   `delivered/` is one way.
-- A `contracts/` folder. A shared contract lives with the epic that owns its capability.
+- A `contracts/` folder. A shared contract lives in a spec, at the level `planning:shared-contracts` gives it.
 - A separate questions file. Clarifying questions sit in the file they concern, and deferred calls are open decisions.
 - An epic registry. The live epics are what `work/` contains, each `epic.md` is its epic's home, and milestone order
   says what comes first.

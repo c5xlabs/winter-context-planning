@@ -12,28 +12,29 @@ Files have the same names wherever they sit, so either framework can find a file
 use. No file takes a name outside this table. An epic folder holds `epic.md` and whichever of the rest it needs; an
 initiative folder holds `initiative.md`, its epic folders, and whichever of the rest apply to it.
 
-| File              | Owner       | Holds                                                                                                         |
-| ----------------- | ----------- | ------------------------------------------------------------------------------------------------------------- |
-| `epic.md`         | Product     | The epic's front door ([`../product/intent.md`](../product/intent.md))                                        |
-| `initiative.md`   | Product     | The initiative's front door ([`../product/intent.md`](../product/intent.md))                                  |
-| `requirements.md` | Product     | Product requirement records ([`../product/requirements.md`](../product/requirements.md))                      |
-| `engineering.md`  | Engineering | Engineering requirements and constraints ([`../engineering/requirements.md`](../engineering/requirements.md)) |
-| `assumptions.md`  | Engineering | The assumptions its requirements rest on ([`../engineering/assumptions.md`](../engineering/assumptions.md))   |
-| `spec.md`         | Engineering | The epic's technical contracts ([`../engineering/specs.md`](../engineering/specs.md))                         |
-| `slices/`         | Engineering | The ordered changes that build the epic ([`../engineering/slices.md`](../engineering/slices.md))              |
-| `sequence.md`     | Shared      | Optional: the order its epics or slices land in, and why ([`./sequence.md`](./sequence.md))                   |
-| `decisions.md`    | Shared      | Decisions of both tiers, open and made ([`./decisions.md`](./decisions.md))                                   |
-| `research/`       | Shared      | Investigation local to the folder                                                                             |
-| `diagrams/`       | Shared      | Optional: diagrams supporting the folder's documents, never in `assets/` ([`./diagrams.md`](./diagrams.md))   |
-| `assets/`         | Shared      | Non-markdown material: proofs of concept, sample configs, images, data                                        |
-| `presentations/`  | Shared      | Material authored to be presented or published                                                                |
-| `mockups/`        | Product     | UI mockups, never in `assets/` ([`../product/mockups.md`](../product/mockups.md))                             |
+| File              | Owner       | Holds                                                                                                               |
+| ----------------- | ----------- | ------------------------------------------------------------------------------------------------------------------- |
+| `epic.md`         | Product     | The epic's front door ([`../product/intent.md`](../product/intent.md))                                              |
+| `initiative.md`   | Product     | The initiative's front door ([`../product/intent.md`](../product/intent.md))                                        |
+| `requirements.md` | Product     | Product requirement records ([`../product/requirements.md`](../product/requirements.md))                            |
+| `engineering.md`  | Engineering | Engineering requirements and constraints ([`../engineering/requirements.md`](../engineering/requirements.md))       |
+| `assumptions.md`  | Engineering | The assumptions its requirements rest on ([`../engineering/assumptions.md`](../engineering/assumptions.md))         |
+| `spec.md`         | Engineering | Technical contracts, the epic's own or those its epics share ([`../engineering/specs.md`](../engineering/specs.md)) |
+| `slices/`         | Engineering | The ordered changes that build the epic ([`../engineering/slices.md`](../engineering/slices.md))                    |
+| `sequence.md`     | Shared      | Optional: the order its epics or slices land in, and why ([`./sequence.md`](./sequence.md))                         |
+| `decisions.md`    | Shared      | Decisions of both tiers, open and made ([`./decisions.md`](./decisions.md))                                         |
+| `research/`       | Shared      | Investigation local to the folder                                                                                   |
+| `diagrams/`       | Shared      | Optional: diagrams supporting the folder's documents, never in `assets/` ([`./diagrams.md`](./diagrams.md))         |
+| `assets/`         | Shared      | Non-markdown material: proofs of concept, sample configs, images, data                                              |
+| `presentations/`  | Shared      | Material authored to be presented or published                                                                      |
+| `mockups/`        | Product     | UI mockups, never in `assets/` ([`../product/mockups.md`](../product/mockups.md))                                   |
 
 The repo root holds `README.md`, `work/`, `delivered/` once anything is delivered, the program's `decisions.md`, and the
 program-wide product files (`planning:product-areas`). It also holds a `requirements.md` when a product requirement
-binds every epic, an `engineering.md` when an engineering record binds the whole system, and the shared `research/`,
-`diagrams/`, `presentations/`, and `supporting/` when there are any. A repo with projects repeats this layout inside
-each project folder and keeps at its root only what binds the whole program ([`./projects.md`](./projects.md)).
+binds every epic, an `engineering.md` when an engineering record binds the whole system, a `spec.md` when live epics
+share a contract no one initiative covers (`planning:shared-contracts`), and the shared `research/`, `diagrams/`,
+`presentations/`, and `supporting/` when there are any. A repo with projects repeats this layout inside each project
+folder and keeps at its root only what binds the whole program ([`./projects.md`](./projects.md)).
 
 `research/` holds findings and options that stop short of a choice, one `research/<subject>/` folder per subject, with
 the scripts that produced the findings beside them. `supporting/` holds reference material authored outside the team and

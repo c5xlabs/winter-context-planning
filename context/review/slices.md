@@ -11,8 +11,8 @@ delivery evidence, and counting slices or changed lines is not a size assessment
 
 ### Complete cut
 
-Every requirement, acceptance bullet, and spec section can be traced to a slice that delivers it, including failure
-behavior and any required migration or closing step.
+Every requirement, acceptance bullet, spec section, and shared contract part the epic builds can be traced to a slice
+that delivers it, including failure behavior and any required migration or closing step.
 
 ### Derivation
 

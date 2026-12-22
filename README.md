@@ -50,7 +50,8 @@ docs say what is true today.
   engineering-owned constraint serving no product requirement.
 - **Assumptions** — product intent engineering had to assume, in the folder's `assumptions.md`, written in product terms
   and deleted once product confirms or rejects it.
-- **Specs** — the technical contracts in the folder's `spec.md` that answer its requirements, frozen once delivered.
+- **Specs** — the technical contracts in an epic's `spec.md` that answer its requirements, frozen once delivered. A
+  contract several epics build lives in their initiative's or project's `spec.md`.
 - **Slices** — the ordered changes that build an epic, one file each in its `slices/`, derived from its requirements and
   spec and cut so the main branch stays releasable after each; the work tracker owns their progress.
 - **Decisions** — `decision:` entries in each folder's shared `decisions.md`, open until the call is made; clarifying

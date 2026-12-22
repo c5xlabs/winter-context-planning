@@ -39,8 +39,9 @@ A sentence saying the repo is organized by epic, under its initiative and, in a 
 - Product rows: `charter/`, `milestones.md`, `delivered.md`, `mockup-kit/` when present, `work/`, `delivered/`, and,
   written as `work/<initiative>/<epic>/…`, `initiative.md`, `epic.md`, `requirements.md`, and `mockups/`. With intent in
   another repo, product has no rows; only in a tracker or wiki, its one row is the tracker-planned epics' `epic.md`.
-- Engineering rows: the root `engineering.md` when present, and, written as `work/<initiative>/<epic>/…`,
-  `engineering.md`, `assumptions.md`, `spec.md` or `spec/`, and `slices/`.
+- Engineering rows: the root `engineering.md` and `spec.md` when present, and, written as `work/<initiative>/<epic>/…`,
+  `engineering.md`, `assumptions.md`, `spec.md` or `spec/`, and `slices/`. Once an initiative or project has a spec, the
+  spec row says so, and that it holds the contracts its epics share.
 - A shared file such as `decisions.md` gets one row, as do `sequence.md` and `diagrams/` once any folder has one.
 - With projects: the program's root files, then one row per `projects/<project>/` naming the product it plans, and the
   folder files written as `projects/<project>/work/<initiative>/<epic>/…`. Those project rows are the repo's list of

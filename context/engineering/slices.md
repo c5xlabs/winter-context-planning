@@ -39,9 +39,9 @@ declared method can observe names the method the slice builds, and building it i
 project declares nothing, state each check so a test could verify it.
 
 Apart from its `code:` and verification-method pointers, a slice holds nothing of its own. Every fact in it comes from
-the epic's requirements, assumptions, spec, or decisions, or from a constraint binding the epic, and the slice cites it
-there. If a slice needs a fact none of them states, add the fact to its home first. Slices can then always be deleted
-and cut again without loss.
+the epic's requirements, assumptions, spec, or decisions, from a shared contract its spec links to
+(`planning:shared-contracts`), or from a constraint binding the epic, and the slice cites it there. If a slice needs a
+fact none of them states, add the fact to its home first. Slices can then always be deleted and cut again without loss.
 
 Nothing outside an epic's `slices/` names one of its slices, except the epic's own `sequence.md` (`planning:sequence`).
 Slices carry no status: the tracker owns their progress, and the epic's `status:` says when the whole epic is delivered.
@@ -80,9 +80,10 @@ before cutting. It decides whether a change can land in one slice or needs a str
 something names the break and cites the policy. When a project has no policy, treat any change to a contract others
 depend on as breaking, and record how to land it as a decision.
 
-Every requirement in the epic, and every acceptance bullet under it, is delivered by at least one slice, and every spec
-section is built by one. A requirement no slice delivers is either unplanned work or shouldn't be there. A slice that
-needs a design its builder cannot settle locally means the spec is missing a section: write it and cite it.
+Every requirement in the epic, and every acceptance bullet under it, is delivered by at least one slice. Every section
+of the epic's spec, and every shared part that spec says the epic builds, is built by one. A requirement no slice
+delivers is either unplanned work or shouldn't be there. A slice that needs a design its builder cannot settle locally
+means the spec is missing a section: write it and cite it.
 
 ## Slice order (planning:slice-order)
 

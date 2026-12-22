@@ -12,7 +12,8 @@ compatibility promise, or the way correctness is established.
 ### Requirement coverage
 
 Each product acceptance criterion and engineering commitment has an identifiable contract or flow. The design does not
-silently narrow a requirement or invent one.
+silently narrow a requirement or invent one. An initiative's or project's spec answers only for the contracts it shares;
+its epics' specs cover the rest.
 
 ### Contract completeness
 
@@ -35,7 +36,8 @@ cross-component ownership.
 
 ### Internal consistency
 
-Types, examples, interfaces, flows, and configuration agree, including contracts shared across spec leaves or epics.
+Types, examples, interfaces, flows, and configuration agree, including contracts shared across spec leaves, epics, or
+levels.
 
 ### Decision readiness
 
@@ -49,8 +51,9 @@ The design solves the bounded capability without requiring speculative abstracti
 ## Artifact fit (planning:spec-review-fit)
 
 `planning:spec-contracts` governs the spec's shape; `planning:shared-contracts` governs a contract answered by several
-specs. The assessment is whether the design is unambiguous and its authoritative contracts can be found, not whether a
-reviewer prefers different section names or more prose.
+specs and the level it lives at, and `planning:spec-freeze` what stays live. The assessment is whether the design is
+unambiguous and its authoritative contracts can be found, not whether a reviewer prefers different section names or more
+prose.
 
 Intent that the design needs but product has not stated is judged against `planning:assumption-record`; derivation uses
 `planning:serves`. A spec cannot settle missing product intent merely by specifying an implementation. Rationale,

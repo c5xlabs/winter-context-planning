@@ -27,8 +27,9 @@ citation in the repo (`planning:moving-ids`).
 Engineering starts once product intent exists, as a `product:` requirement or wherever the README says product lives.
 
 1. **Derive.** In the epic's folder, write the requirements the product needs, an assumption wherever intent is missing,
-   and the spec once the mechanics need their own readers. Each cites the product intent it serves. Citation runs one
-   way: product files never cite engineering ids.
+   and the spec once the mechanics need their own readers. Each cites the product intent it serves. A contract shared
+   with other epics goes in the spec `planning:shared-contracts` names. Citation runs one way: product files never cite
+   engineering ids.
 2. **Slice.** Cut the epic into the ordered changes that build it, in its `slices/`, following
    [`./workflows/slice-an-epic.md`](./workflows/slice-an-epic.md). Slicing often surfaces gaps; fill each at its home
    before a slice cites it ([`./engineering/slices.md`](./engineering/slices.md)).

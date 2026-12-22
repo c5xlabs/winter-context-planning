@@ -36,7 +36,8 @@ It may also have:
 - `mockup-kit/`, the one kit every project's mockups share ([mockups.md](../product/mockups.md))
 - `research/`, `diagrams/`, `presentations/`, and `supporting/`, as in a repo without projects
 
-Every epic belongs to a project, so the root has no `work/` or `delivered/`.
+Every epic belongs to a project, so the root has no `work/` or `delivered/`, and no `spec.md`: a contract that crosses
+projects lives in one of them (`planning:cross-project`).
 
 ## The project folder (planning:project-folder)
 
@@ -46,8 +47,8 @@ A project folder is laid out like the root of a repo without projects, minus wha
 It always has `charter/`, whose `mission.md` is the project's front door; the `milestones.md` and `delivered.md`
 registries ([registries.md](../product/registries.md)); and `work/` and `delivered/` for its live and archived epic and
 initiative folders. It may have `requirements.md` and `engineering.md` for records that bind every epic in the project,
-`decisions.md` for decisions that span its epics or that no epic owns, and `research/`, `diagrams/`, and
-`presentations/`.
+`spec.md` for contracts its live epics share across initiatives (`planning:shared-contracts`), `decisions.md` for
+decisions that span its epics or that no epic owns, and `research/`, `diagrams/`, and `presentations/`.
 
 An epic lives at `projects/<project>/work/<epic>/`, or `projects/<project>/work/<initiative>/<epic>/` under an
 initiative, and moves to the same path under the project's `delivered/` when it is delivered.
@@ -63,8 +64,10 @@ project slug always names that project. Like any product id, a project slug is n
 Each record lives at the narrowest level it binds: an epic or initiative, a project, or the program. A requirement,
 constraint, or decision that binds more than one project, or a milestone that is no single project's destination,
 belongs to the program. A capability several projects build on is a capability epic in the project that owns it
-([layout.md](./layout.md)), since the program root holds no work; other projects cite it by its full id. Nothing shared
-is copied into a second project. Where personas and jobs live is covered in [charter.md](../product/charter.md).
+([layout.md](./layout.md)), since the program root holds no work; other projects cite it by its full id. A contract
+several projects build or use lives in the project that owns its capability, at the level `planning:shared-contracts`
+gives it there; an epic of another project that adds to it puts it in the owning project's own spec. Nothing shared is
+copied into a second project. Where personas and jobs live is covered in [charter.md](../product/charter.md).
 
 Moving an epic or initiative to another project, or a record from a project up to the program, changes its id
 ([namespaces.md](./namespaces.md)).
