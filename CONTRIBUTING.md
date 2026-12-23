@@ -1,42 +1,32 @@
 # Contributing
 
-`winter-context-planning` holds the rules of the Planning Framework, under `context/`. This file is about changing the
-framework itself. The rules for a requirements repo's own content are in
-[`context/contributing.md`](./context/contributing.md).
+This is about changing the framework itself. The rules for a planning repository's own content are in
+[context/contributing.md](./context/contributing.md).
 
-## Routing
+## Read first
 
-[`context/index.md`](./context/index.md) routes to the rule folders, `contributing.md`, and the workflows. Each folder's
-`index.md` routes to its own files. Content rules go in the tier they govern, or in `shared/` when they bind both;
-artifact-evaluation criteria go in `review/`. Each row says when to read the file, not what it contains. The root
-[`index.md`](./index.md) is only a short pointer to the hub.
+- [context/maintaining.md](./context/maintaining.md): adding, moving, or removing a rule, or citing one
+- [context/index.md](./context/index.md): finding the file that owns a rule
+- [context/verification/index.md](./context/verification/index.md): planning how a change will be verified, or verifying
+  it
 
-When you add, move, or remove a rule file, update its row in its folder's index in the same change. A `planning:` rule
-id is defined only in the heading of its rule, every slug is unique, and the rule's id sits in its file's Rule ids cell.
-One rule cites another by its bare id in backticks, `` `planning:<slug>` ``, never as a link; the Rule ids columns
-resolve it.
+## Delivery
+
+- **Landing**: pull request, with bypass. Maintainers push to `master` directly, since few people write here; everyone
+  else opens a pull request.
+- **History**: linear and rebased, so each commit is one complete change. GitHub does not protect `master`.
+- **Required checks**: none enforced by GitHub. The `Markdown` job runs on every push and pull request; a maintainer
+  runs the same commands before pushing.
 
 ## Commit messages
 
 [Conventional Commits](https://www.conventionalcommits.org/) with the scope `winter-context-planning`. The type is
-usually `docs`; `feat`, `fix`, `chore`, and `refactor` also apply.
+usually `docs`; `feat`, `fix`, `refactor`, and `chore` also apply. Co-author agent-assisted commits the way your harness
+does.
 
-```text
-docs(winter-context-planning): <description>
-```
+## Checks
 
-Co-author agent-assisted commits the way your harness does.
-
-## Pre-push checks
-
-Every change, copyedits included, passes the two markdown checks CI runs:
-
-```bash
-dprint check          # dprint fmt to apply
-rumdl check .         # rumdl check . --fix for the autofixable subset
-```
-
-## Delivery
-
-Primary contributors rebase onto the latest `origin/master` and push directly to `master`. Outside contributors open a
-PR against `master`.
+A change passes the verification methods in [context/verification/matrix.md](./context/verification/matrix.md) before it
+lands. Those methods follow winter-canon's
+[verifiability matrix](https://github.com/c5xlabs/winter-canon/blob/master/verifiability-matrix.md) convention, which
+governs how a repository declares them.
